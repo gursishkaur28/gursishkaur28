@@ -1,167 +1,110 @@
 
-<!-- INTRODUCTION -->
+# Gursish Kaur
 
-<h1 align="center">Hey, I'm Gursish Kaur 👋</h1>
+**Computer Science Undergraduate | Software Developer in the Making**
 
-<p align="center">
-  <b>Computer Science Undergraduate · Developer · Open Source Contributor</b>
-</p>
+I enjoy turning ideas into functional applications, exploring new technologies and solving problems through code.
 
-<p align="center">
-  <i>Curious about technology. Passionate about building.</i>
-</p>
-
-<!-- SOCIAL LINKS -->
-
-<p align="center">
-  <a href="https://linkedin.com/in/gursish-kaur">
-    <img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/gursish-kaur/">
-    <img src="https://img.shields.io/badge/LeetCode-181717?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
-  </a>
-  <a href="mailto:gursishkaur28@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-181717?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://instagram.com/_gursishhh">
-    <img src="https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://github.com/gursishkaur28">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+[LinkedIn](https://linkedin.com/in/gursish-kaur) · [LeetCode](https://leetcode.com/u/gursish-kaur/) · [Email](mailto:gursishkaur28@gmail.com) · [Instagram](https://instagram.com/_gursishhh) · [GitHub](https://github.com/gursishkaur28)
 
 ---
 
-## ✦ About Me
+### 01 / About Me
 
-I'm a Computer Science undergraduate at **Chitkara University**, interested in software engineering, full-stack development and building meaningful digital experiences.
-
-- Pursuing B.Tech in Computer Science & Engineering — 2029
-- Working with Java, React, JavaScript and MySQL
-- Practising Data Structures & Algorithms
-- Exploring backend development, REST APIs and database architecture
-- Interested in artificial intelligence and modern web technologies
-- Passionate about clean code, intuitive interfaces and problem-solving
-- Open Source Contributor — GSSoC & NSOC 2026
-- Open to software development internships and collaborations
+- Computer Science & Engineering undergraduate at Chitkara University.
+- Expected graduation: 2029.
+- Interested in full-stack development and software engineering.
+- Building a strong foundation in Java, DSA and database management.
+- Exploring backend systems, API integration and artificial intelligence.
+- Open Source Contributor — GSSoC & NSOC 2026.
+- Open to software development internships and collaborations.
 
 ---
 
-<h2 align="center">✦ Technical Toolkit</h2>
+### 02 / Technical Stack
 
-<p align="center">
-  <i>My development ecosystem.</i>
-</p>
+**Programming Languages**
 
-<table align="center">
-  <tr>
-    <td><b>Programming Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js&theme=dark"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend Development</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend & Databases</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb&theme=dark"/>
-      <br/>
-      Java · JDBC · SQL
-    </td>
-  </tr>
-  <tr>
-    <td><b>Developer Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Design & Deployment</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=figma,vercel,netlify&theme=dark"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Operating Systems</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=apple,linux,ubuntu&theme=dark"/>
-    </td>
-  </tr>
-</table>
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js&theme=dark"/>
+
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark"/>
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb&theme=dark"/>
+
+`Java` `JDBC` `SQL`
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark"/>
+
+**Design & Deployment**
+
+<img src="https://skillicons.dev/icons?i=figma,vercel,netlify&theme=dark"/>
+
+**Development Environment**
+
+<img src="https://skillicons.dev/icons?i=apple,linux,ubuntu&theme=dark"/>
 
 ---
 
-## ✦ Technical Foundations
+### 03 / Computer Science Foundations
 
-<p>
-  <img src="https://img.shields.io/badge/Object_Oriented_Programming-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Data_Structures_and_Algorithms-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Database_Management-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Responsive_Web_Design-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Version_Control-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Debugging-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Problem_Solving-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Software_Engineering-181717?style=flat-square"/>
-</p>
-
----
-
-## ✦ Currently Exploring
-
-| Domain | Focus |
+| Concept | Focus Area |
 | :--- | :--- |
-| Software Engineering | Clean code and development practices |
-| Full Stack Development | Modern and scalable web applications |
-| Backend Development | REST APIs and server-side programming |
-| Data Structures & Algorithms | Logic and computational thinking |
-| Database Systems | SQL and database connectivity |
-| Artificial Intelligence | Fundamentals and practical applications |
+| Object-Oriented Programming | Classes, objects, inheritance and polymorphism |
+| Data Structures & Algorithms | Logical thinking and efficient problem-solving |
+| Database Management | SQL, relational databases and JDBC |
+| Web Development | Responsive interfaces and application development |
+| Software Engineering | Debugging, clean code and development practices |
+| Version Control | Git, GitHub and collaborative development |
 
 ---
 
-<h2 align="center">✦ Open Source & Community</h2>
+### 04 / Currently Learning
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GSSoC-2026-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NSOC-2026-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Open_Source-Contributor-181717?style=for-the-badge&logo=opensourceinitiative&logoColor=white"/>
-</p>
-
-<p align="center">
-  Learning through collaboration, hackathons and open-source contributions.
-</p>
+- Advanced Java and backend development
+- Data Structures and Algorithms
+- REST APIs and system architecture fundamentals
+- Full-stack application development
+- Artificial Intelligence and emerging technologies
 
 ---
 
-<h2 align="center">✦ Explore My Work</h2>
+### 05 / Beyond the Code
 
-<p align="center">
-  <a href="https://github.com/gursishkaur28?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/gursish-kaur/">
-    <img src="https://img.shields.io/badge/LeetCode_Profile-181717?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
-  </a>
-</p>
+**Open Source**
+
+- GirlScript Summer of Code — 2026
+- NSOC — 2026
+
+**Technical Interests**
+
+Hackathons · UI/UX Design · Open Source · Artificial Intelligence · Cybersecurity
+
+**Problem Solving**
+
+Practising DSA and improving my algorithmic thinking through LeetCode.
+
+[View my LeetCode profile ↗](https://leetcode.com/u/gursish-kaur/)
 
 ---
 
-<h3 align="center">Always a work in progress.</h3>
+### 06 / Explore My Work
+
+[Browse my GitHub repositories ↗](https://github.com/gursishkaur28?tab=repositories)
+
+I'm always interested in learning from other developers, contributing to meaningful projects and exploring new opportunities.
+
+---
 
 <p align="center">
-  Learning. Building. Evolving.
+  <b>Curiosity is the starting point. Consistency is the process.</b>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/gursish-kaur">Let's connect ↗</a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gursishkaur28&label=Profile%20Views&color=grey&style=flat-square"/>
+  <sub>Always learning. Always building. Always evolving.</sub>
 </p>

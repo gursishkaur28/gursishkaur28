@@ -2,7 +2,7 @@
 <!-- ================= BANNER ================= -->
 
 <p align="center">
-  <img src="[./banner.png](https://chatgpt.com/s/m_6b2f7b1686248191bb4c8bdef1606229)" width="100%" alt="Gursish Kaur — Developer"/>
+  <img src="Monochrome Developer Workspace Banner.png" width="100%" alt="Gursish Kaur — Developer"/>
 </p>
 
 <h1 align="center">Hey, I'm Gursish.</h1>

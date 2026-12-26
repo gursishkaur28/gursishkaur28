@@ -1,19 +1,17 @@
 
-<!-- ================= INTRODUCTION ================= -->
+<!-- INTRODUCTION -->
 
-<img align="left" width="110" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4bb.svg" alt="Laptop"/>
+<h1 align="center">Hey, I'm Gursish Kaur 👋</h1>
 
-<h1>Hey, I'm Gursish Kaur!</h1>
+<p align="center">
+  <b>Computer Science Undergraduate · Developer · Open Source Contributor</b>
+</p>
 
-<b>Computer Science Undergraduate | Software Development | Open Source</b>
+<p align="center">
+  <i>Curious about technology. Passionate about building.</i>
+</p>
 
-Building with curiosity, learning with purpose.
-
-<br clear="both"/>
-
-<br/>
-
-<!-- ================= SOCIAL LINKS ================= -->
+<!-- SOCIAL LINKS -->
 
 <p align="center">
   <a href="https://linkedin.com/in/gursish-kaur">
@@ -35,29 +33,25 @@ Building with curiosity, learning with purpose.
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
-
 ## ✦ About Me
 
-I'm a Computer Science undergraduate at **Chitkara University**, passionate about software engineering, full-stack development and building practical, user-focused applications.
+I'm a Computer Science undergraduate at **Chitkara University**, interested in software engineering, full-stack development and building meaningful digital experiences.
 
-- 🎓 Pursuing B.Tech in Computer Science & Engineering — 2029
-- 💻 Working with Java, React, JavaScript and MySQL
-- 🧩 Developing problem-solving skills through DSA and LeetCode
-- ⚙️ Interested in backend architecture, database management and API integration
-- 🌐 Exploring responsive web development and modern UI design
-- 🌱 Learning software engineering principles and emerging technologies
-- 🤝 Open Source Contributor — GSSoC & NSOC 2026
-- 💼 Open to software development internships and technical collaborations
+- Pursuing B.Tech in Computer Science & Engineering — 2029
+- Working with Java, React, JavaScript and MySQL
+- Practising Data Structures & Algorithms
+- Exploring backend development, REST APIs and database architecture
+- Interested in artificial intelligence and modern web technologies
+- Passionate about clean code, intuitive interfaces and problem-solving
+- Open Source Contributor — GSSoC & NSOC 2026
+- Open to software development internships and collaborations
 
 ---
-
-<!-- ================= TECH STACK ================= -->
 
 <h2 align="center">✦ Technical Toolkit</h2>
 
 <p align="center">
-  <i>Languages, frameworks and tools I work with and explore.</i>
+  <i>My development ecosystem.</i>
 </p>
 
 <table align="center">
@@ -82,7 +76,7 @@ I'm a Computer Science undergraduate at **Chitkara University**, passionate abou
     </td>
   </tr>
   <tr>
-    <td><b>Version Control & Tools</b></td>
+    <td><b>Developer Tools</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark"/>
     </td>
@@ -103,38 +97,33 @@ I'm a Computer Science undergraduate at **Chitkara University**, passionate abou
 
 ---
 
-<!-- ================= CORE CONCEPTS ================= -->
-
-## ✦ Core Competencies
+## ✦ Technical Foundations
 
 <p>
   <img src="https://img.shields.io/badge/Object_Oriented_Programming-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Data_Structures_&_Algorithms-181717?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Data_Structures_and_Algorithms-181717?style=flat-square"/>
   <img src="https://img.shields.io/badge/Database_Management-181717?style=flat-square"/>
   <img src="https://img.shields.io/badge/Responsive_Web_Design-181717?style=flat-square"/>
   <img src="https://img.shields.io/badge/Version_Control-181717?style=flat-square"/>
   <img src="https://img.shields.io/badge/Debugging-181717?style=flat-square"/>
   <img src="https://img.shields.io/badge/Problem_Solving-181717?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Software_Development-181717?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Software_Engineering-181717?style=flat-square"/>
 </p>
 
 ---
 
-<!-- ================= CURRENT FOCUS ================= -->
+## ✦ Currently Exploring
 
-## ✦ Currently Learning
-
-| Area | Focus |
+| Domain | Focus |
 | :--- | :--- |
-| Software Development | Clean code and software engineering principles |
-| Data Structures & Algorithms | Problem-solving and computational thinking |
+| Software Engineering | Clean code and development practices |
+| Full Stack Development | Modern and scalable web applications |
 | Backend Development | REST APIs and server-side programming |
-| Database Systems | SQL, database design and connectivity |
-| Artificial Intelligence | AI fundamentals and practical applications |
+| Data Structures & Algorithms | Logic and computational thinking |
+| Database Systems | SQL and database connectivity |
+| Artificial Intelligence | Fundamentals and practical applications |
 
 ---
-
-<!-- ================= OPEN SOURCE ================= -->
 
 <h2 align="center">✦ Open Source & Community</h2>
 
@@ -145,43 +134,34 @@ I'm a Computer Science undergraduate at **Chitkara University**, passionate abou
 </p>
 
 <p align="center">
-  Contributing, collaborating and growing through the developer community.
+  Learning through collaboration, hackathons and open-source contributions.
 </p>
 
 ---
 
-<!-- ================= CONTRIBUTIONS ================= -->
-
-<h2 align="center">✦ Contribution Activity</h2>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gursishkaur28&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity"/>
-</p>
+<h2 align="center">✦ Explore My Work</h2>
 
 <p align="center">
   <a href="https://github.com/gursishkaur28?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/gursish-kaur/">
+    <img src="https://img.shields.io/badge/LeetCode_Profile-181717?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
   </a>
 </p>
 
 ---
 
-<!-- ================= FOOTER ================= -->
-
-<h3 align="center">Good things are built together.</h3>
+<h3 align="center">Always a work in progress.</h3>
 
 <p align="center">
-  Open to internships, collaborations and meaningful conversations.
+  Learning. Building. Evolving.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/gursish-kaur">Connect with me on LinkedIn ↗</a>
+  <a href="https://linkedin.com/in/gursish-kaur">Let's connect ↗</a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=gursishkaur28&label=Profile%20Views&color=grey&style=flat-square"/>
-</p>
-
-<p align="center">
-  <sub>Learn intentionally. Build consistently. Stay curious.</sub>
 </p>
